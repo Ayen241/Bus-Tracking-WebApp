@@ -1,0 +1,33 @@
+.logo{
+    width: 80px;
+}
+.background {
+    background-image: url('../images/dashboardbg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.bar{
+    background-color: #111827; 
+
+}
+.header{
+    background-color: #111827; 
+    height: 70px;
+    padding: 20px;
+    padding-left: 180px;
+}
+.notibar{
+    background-color: #111827;
+    color: white;
+    border-radius: 20px;
+    height: 60px;
+    padding: 20px;
+    padding-left: 40px;
+}
+.pictures {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}

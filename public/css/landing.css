@@ -1,0 +1,271 @@
+
+body {
+    font-family: Arial;
+    color: rgb(0, 0, 0);
+}
+
+.split {
+    height: 100%;
+    width: 16%;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    overflow-x: hidden;
+    padding-top: 20px;
+}
+
+.left {
+    left: 0;
+    background-color: #666666;  
+}
+
+.right {
+    right: 0;
+    background-color: rgb(255, 255, 255);
+}
+
+.centereda {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    p {
+        font-size: 35px;
+      }
+    a{
+color :black
+    }
+}
+
+.centeredb {
+    position: absolute;
+    top: 5%;
+    left: 40%;
+    text-align:left;
+    p {
+        font-size: 25px;
+      }
+}
+
+.hr{
+   position:absolute;
+   top:28%;
+   width:100%;
+   border-width: 1px;
+   border-color: black;
+}
+
+.back-button {
+    position: absolute;
+    transform: translate(50%, 560%);
+    padding: 30px 50px;
+    font-size: 16px;
+    color:white;
+    background-color: #0a002f;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+ 
+}
+
+.user-icon {
+    position:absolute;
+    top:5%;
+    left:23%;
+}
+
+.button {
+    position:absolute;
+    top:40%;
+    left:23%;
+    color: white;
+    padding: 70px 75px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.register-button {
+    background-color: black;
+}
+
+.report {
+    position:absolute;
+    top:40%;
+    left:43%;
+    border-left: 98px solid transparent;
+    border-right: 98px solid transparent;
+    border-bottom: 167px solid rgb(0, 0, 0);
+    text-align: center;
+}
+
+.exclamation {
+    font-size: 100px; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-51%, 23%);
+}
+
+.feedback {
+    position:absolute;
+    top:38%;
+    left:62%;
+}
+
+.news-button {
+    position:absolute;
+    bottom:4%;
+    left:23%;
+    color: rgb(255, 255, 255);
+    background-color: #0a002f;
+    padding: 50px 320px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.dropbtn {
+    background-color: #0a002f;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    padding: 30px 280px;
+}
+
+.dropdown {
+    position:absolute;
+    top:34%;
+    left:42%;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #675d82;
+    min-width: 682px;
+    box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 12px;
+    text-decoration: none;
+    display: block;
+}
+
+
+.dropdown-content a:hover {
+    background-color: #ddd;
+}
+
+
+.dropdown.active .dropdown-content {
+    display: block;
+    min-width: 682px;
+}
+
+
+
+.saveButton{
+    position: absolute;
+    top:48%;
+    left:79%;
+    font-size: 25px;
+    background-color: #000000;
+    color:white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+
+.exclamation2 {
+    font-size: 170px; 
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 20%);
+}
+
+.box1 {
+    position:absolute;
+    top:40%;
+    left:25%;
+    width: 500px;
+    height: 120px;
+    background-color: #0a002f;
+    color:white;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+    display: inline-block;
+}
+
+.box2 {
+    position:absolute;
+    top:60%;
+    left:25%;
+    width: 500px;
+    height: 120px;
+    background-color: #0a002f;
+    color:white;
+    margin-top:20px;
+    margin-left: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+    display: inline-block;
+}
+
+.report2 {
+    position:absolute;
+    top:40%;
+    left:43%;
+    border-left: 150px solid transparent;
+    border-right: 150px solid transparent;
+    border-bottom: 270px solid rgb(0, 0, 0);
+    text-align: center;
+}
+
+.reportbutton {
+    position:absolute;
+    bottom: 8%;
+    left:46%;
+    padding: 15px  75px;
+    color: rgb(255, 255, 255);
+    background-color: #0a002f;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
+
+.report-success {
+    position:absolute;
+    bottom: 3%;
+    left:43%;
+    padding: 15px  75px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+}
